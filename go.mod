@@ -14,7 +14,7 @@ require (
 	github.com/go-zookeeper/zk v1.0.2
 	github.com/gogo/protobuf v1.3.2
 	github.com/golang/mock v1.6.0
-	github.com/golang/protobuf v1.5.2
+	github.com/golang/protobuf v1.5.4
 	github.com/golang/snappy v0.0.2 // indirect
 	github.com/google/uuid v1.3.0
 	github.com/hashicorp/consul/api v1.12.0
